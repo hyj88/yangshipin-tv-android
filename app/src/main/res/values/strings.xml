@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">央视频 TV</string>
+    <string name="tab_cctv">CCTV</string>
+    <string name="tab_weishi">卫视</string>
+    <string name="menu_hint">上下选台 · 左右切类 · 确定换台 · 返回隐藏</string>
+    <string name="loading_text">正在加载中央一台…</string>
+    <string name="exit_confirm">再按一次返回键退出央视频 TV</string>
+    <string name="badge_playing">播放中</string>
+    <string name="badge_pending">待切换</string>
+</resources>

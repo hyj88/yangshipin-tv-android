@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tv_black">#000000</color>
+    <color name="menu_bg">#E6181A1F</color>
+    <color name="menu_header_bg">#F220232A</color>
+    <color name="menu_divider">#26FFFFFF</color>
+    <color name="accent_red">#E51923</color>
+    <color name="accent_red_soft">#33E51923</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_muted">#73FFFFFF</color>
+    <color name="item_focused_bg">#38FFFFFF</color>
+    <color name="osd_bg">#CC14161A</color>
+    <color name="cooldown_bg">#D9B71C1C</color>
+</resources>
